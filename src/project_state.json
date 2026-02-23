@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "India-first fashion ecommerce platform using Medusa.js v2 with custom modules for size intelligence, visual reviews, social commerce, delivery slots, loyalty programs, GST invoicing, and multi-warehouse support",
+  "architectural_notes": [
+    "Monorepo with pnpm workspace: /apps/medusa (backend), /apps/storefront (Next.js), /packages/shared (types)",
+    "Medusa.js v2 as commerce core with custom modules following Medusa v2 patterns",
+    "Tech stack: Node.js 20 LTS, TypeScript, PostgreSQL, Redis, Elasticsearch, Next.js App Router, Tailwind CSS",
+    "All custom modules implemented as proper Medusa v2 modules with migrations",
+    "Outbox pattern for reliable event delivery to external systems",
+    "India-specific compliance: GST invoicing with CGST/SGST/IGST, TCS/TDS hooks, invoice PDFs",
+    "Razorpay as primary payment provider with abstracted interface for future providers",
+    "Elasticsearch for product search with facets, autocomplete, and real-time indexing",
+    "Docker Compose for local development, K8s manifests for production deployment",
+    "Security: Redis rate limiting, zod validation, webhook signature verification, structured logging with pino"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Size Intelligence Module with admin-managed size charts, fit recommender, and analytics tracking",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Visual Reviews Module with photo/video uploads, verified buyer validation, and moderation workflow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Social Feed Module with shoppable Instagram-style posts and admin management",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Upsell & Bundles Module with cart recommendations, bundle rules, and free-shipping progress",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Delivery Slot Module with pincode serviceability, time slot selection, and capacity management",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Lookbook Module with editorial content and hotspot-tagged products",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Loyalty & Referrals Module with points system and referral rewards",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Outbox/Integrations Module for reliable event delivery with webhook support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "GST Invoicing Module with compliant invoice generation, CGST/SGST/IGST calculation, and PDF generation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "TCS/TDS Hooks Module with configurable computation and ERP integration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Multi-Warehouse Module with inventory management and nearest warehouse selection (feature-flagged)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Elasticsearch Search Module with faceted search, autocomplete, and real-time indexing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Razorpay payment integration with COD support, webhook verification, and idempotency",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Returns & Exchanges workflow with reason codes and size exchange flow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Complete Next.js storefront with all pages (home, PLP, PDP, cart, checkout, account)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Custom Medusa Admin UI extensions for all custom modules",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Docker Compose infrastructure with all services and K8s production manifests",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Security features: rate limiting, input validation, structured logging, and metrics endpoint",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Seed scripts with demo data for end-to-end testing",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "India Fashion Ecommerce Platform",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

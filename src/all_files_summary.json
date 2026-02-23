@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend canister entry point with no implemented functionality.",
+  "feature_evidence.json": "Empty feature evidence report with no documented features.",
+  "frontend-file-summaries.txt": "JSON metadata containing summaries of three frontend files: App.tsx (compatibility notice), main.tsx (React entry point), and index.css (design tokens).",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system defining comprehensive design tokens for light and dark modes including sidebar, chart, and semantic color variables.",
+  "frontend/index.html": "HTML entry point for the India Fashion Ecommerce Platform that loads the React application via main.tsx.",
+  "frontend/src/App.tsx": "Main React component displaying a detailed platform compatibility notice explaining why Medusa.js ecommerce stack cannot run on Internet Computer and suggesting alternative approaches.",
+  "frontend/src/hooks/useActor.ts": "React hook managing backend actor creation with Internet Identity authentication, using React Query for caching and automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/index.css": "Duplicate of frontend/index.css containing Tailwind directives and OKLCH color system variables for light and dark mode theming.",
+  "frontend/src/main.tsx": "React application entry point setting up QueryClient and InternetIdentityProvider wrappers around the App component with CSS imports.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining OKLCH-based color system, container settings, custom animations, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state file defining an India-first fashion ecommerce platform built on Medusa.js v2 with 15 custom modules including size intelligence, visual reviews, social commerce, delivery slots, loyalty programs, GST invoicing, and multi-warehouse support. Uses monorepo structure with pnpm, PostgreSQL, Redis, Elasticsearch, Next.js App Router, and includes Docker/K8s deployment configurations."
+}

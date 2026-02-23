@@ -1,0 +1,33 @@
+{
+  "kind": "build_request",
+  "title": "India-First Fashion Ecommerce Platform with Medusa.js v2",
+  "projectName": "Fashion Commerce India",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "This platform requires Medusa.js v2, Node.js, PostgreSQL, Redis, Elasticsearch, Next.js, and Docker - technologies that are not supported by the Internet Computer platform",
+    "The Internet Computer only supports Motoko backend and React frontend with TypeScript",
+    "External databases like PostgreSQL, caching systems like Redis, and search engines like Elasticsearch cannot be used",
+    "Third-party payment integrations like Razorpay require custom implementation patterns not available in this environment",
+    "Multi-service architectures with separate backend/storefront apps are not supported - only single-actor Motoko backend with React frontend",
+    "Docker, Kubernetes, and traditional cloud infrastructure are incompatible with Internet Computer deployment model"
+  ],
+  "nonGoals": [
+    "Medusa.js v2 commerce engine integration",
+    "PostgreSQL database setup",
+    "Redis caching and job queue",
+    "Elasticsearch search infrastructure",
+    "Next.js App Router storefront",
+    "Monorepo with multiple apps structure",
+    "Docker Compose local development environment",
+    "Kubernetes production manifests",
+    "Node.js backend services",
+    "External payment provider integrations (Razorpay, PayU, Cashfree)",
+    "Traditional webhook-based integrations",
+    "Multi-service microarchitecture"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

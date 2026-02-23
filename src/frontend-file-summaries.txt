@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Main application component displaying a platform compatibility notice explaining why the requested Medusa.js ecommerce stack cannot be built on Internet Computer and presenting alternative options.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the main App component with proper relative CSS import path.",
+  "frontend/src/index.css": "Global stylesheet with Tailwind directives and OKLCH color system variables for light and dark modes, defining the complete design token system for the application."
+}

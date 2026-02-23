@@ -1,2 +1,3 @@
-# india-fashion-ecommerce
-Exported from Caffeine project: India Fashion Ecommerce
+## India Fashion Ecommerce Platform
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
